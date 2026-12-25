@@ -163,7 +163,7 @@ image without installing anything:
 
 ```bash
 export VPN_URL=https://vpn.example.com VPN_API_TOKEN=oa_vpn_...
-curl -LO https://github.com/openasy/vpn/releases/download/v0.12.0/openasy-vpn.ts
+curl -LO https://github.com/openasy/vpn/releases/download/v0.14.0/openasy-vpn.ts
 node openasy-vpn.ts help
 node openasy-vpn.ts sessions
 
