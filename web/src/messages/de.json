@@ -8,6 +8,8 @@
     "members": "Mitglieder",
     "signin": "Anmeldung",
     "tokens": "API-Tokens",
+    "audit-log": "Audit-Protokoll",
+    "backups": "Sicherungen",
     "account": "Konto"
   },
   "overview": {
@@ -45,6 +47,8 @@
     "members": "Wer sich bei diesem VPN anmelden darf und mit welcher Rolle. Betrachter sehen alles; Bearbeiter fügen außerdem Personen und Geräte hinzu und beenden Sitzungen; Admins entfernen außerdem Personen und verwalten Gruppen, IP-Gruppen, Mitglieder und Tokens.",
     "signin": "Identitätsanbieter, mit denen sich Personen anmelden können, etwa OpenAsy Identity, Keycloak oder Microsoft Entra ID, und welche ihrer Gruppen welche Rolle geben.",
     "tokens": "Für Skripte und das Kommandozeilenwerkzeug. Jedes Token hat eine Rolle und ein Ablaufdatum; das Secret wird einmal angezeigt.",
+    "audit-log": "Wer was getan hat und was abgelehnt wurde.",
+    "backups": "Kopien der Datenbank dieses Produkts und wie man eine wiederherstellt.",
     "adminsOnly": "Nur für Admins",
     "askAdmin": "Bitten Sie einen Admin dieses VPN um Zugriff.",
     "signOut": "Abmelden"

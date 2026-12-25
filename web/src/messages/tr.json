@@ -8,6 +8,8 @@
     "members": "Üyeler",
     "signin": "Oturum açma",
     "tokens": "API token'ları",
+    "audit-log": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap"
   },
   "overview": {
@@ -45,6 +47,8 @@
     "members": "Bu VPN'e kimin hangi rolle oturum açabileceği. İzleyiciler her şeyi görür; düzenleyiciler ayrıca kişi ve cihaz ekler, oturum sonlandırır; yöneticiler ayrıca kişileri kaldırır, grupları, IP gruplarını, üyeleri ve token'ları yönetir.",
     "signin": "Kişilerin oturum açabileceği kimlik sağlayıcıları (OpenAsy Identity, Keycloak veya Microsoft Entra ID gibi) ve hangi gruplarının hangi rolü verdiği.",
     "tokens": "Betikler ve komut satırı aracı için. Her token'ın bir rolü ve bitiş tarihi vardır; sırrı bir kez gösterilir.",
+    "audit-log": "Kim ne yaptı ve ne reddedildi.",
+    "backups": "Bu ürünün veritabanı kopyaları ve geri yükleme.",
     "adminsOnly": "Yalnızca yöneticiler",
     "askAdmin": "Erişim için bu VPN'in bir yöneticisine başvurun.",
     "signOut": "Çıkış yap"

@@ -12,9 +12,33 @@ import {
   type ProductId,
   useThemePreference,
 } from "@openasy/ui";
-import { AccountSettings, AuthGate, MembersSettings, SignInSettings, TokensSettings, useAccountMenu, useAuth, useInstallBrand } from "@openasy/auth/react";
+import {
+  AccountSettings,
+  AuditLog,
+  AuthGate,
+  BackupsSettings,
+  MembersSettings,
+  SignInSettings,
+  TokensSettings,
+  useAccountMenu,
+  useAuth,
+  useInstallBrand,
+} from "@openasy/auth/react";
 import colophon from "virtual:openasy-colophon";
-import { Activity, KeyRound, LayoutDashboard, LogIn, LogOut, Network, Server as ServerIcon, UserRound, Users, UsersRound } from "lucide-react";
+import {
+  Activity,
+  DatabaseBackup,
+  KeyRound,
+  LayoutDashboard,
+  LogIn,
+  LogOut,
+  Network,
+  ScrollText,
+  Server as ServerIcon,
+  UserRound,
+  Users,
+  UsersRound,
+} from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { api, type Person, type ProductLink, type Session } from "./api.ts";
 import { AccessPage } from "./access.tsx";
@@ -26,7 +50,20 @@ import { ServersPage } from "./servers.tsx";
 import { SessionsPage } from "./sessions.tsx";
 import { useApi, useData } from "./shared.tsx";
 
-export const PAGES = ["overview", "people", "access", "sessions", "servers", "account", "members", "signin", "tokens", "about"] as const;
+export const PAGES = [
+  "overview",
+  "people",
+  "access",
+  "sessions",
+  "servers",
+  "account",
+  "members",
+  "signin",
+  "tokens",
+  "audit-log",
+  "backups",
+  "about",
+] as const;
 type Page = (typeof PAGES)[number];
 type Route = { page: Page } | { page: "person"; id: string };
 
@@ -75,12 +112,15 @@ function Product() {
           { id: "members", label: t("nav.members"), icon: Users },
           { id: "signin", label: t("nav.signin"), icon: LogIn },
           { id: "tokens", label: t("nav.tokens"), icon: KeyRound },
+          { id: "audit-log", label: t("nav.audit-log"), icon: ScrollText },
+          { id: "backups", label: t("nav.backups"), icon: DatabaseBackup },
         ]
       : []),
     { id: "account", label: t("nav.account"), icon: UserRound },
   ];
   const page = route.page;
-  const settings = page === "account" || page === "members" || page === "signin" || page === "tokens" ? page : undefined;
+  const settings =
+    page === "account" || page === "members" || page === "signin" || page === "tokens" || page === "audit-log" || page === "backups" ? page : undefined;
 
   return (
     <AppShell
@@ -134,8 +174,12 @@ function Product() {
             <MembersSettings />
           ) : settings === "signin" ? (
             <SignInSettings />
-          ) : (
+          ) : settings === "tokens" ? (
             <TokensSettings />
+          ) : settings === "audit-log" ? (
+            <AuditLog />
+          ) : (
+            <BackupsSettings />
           )}
         </>
       )}

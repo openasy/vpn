@@ -8,6 +8,8 @@
     "members": "Members",
     "signin": "Sign-in",
     "tokens": "API tokens",
+    "audit-log": "Audit log",
+    "backups": "Backups",
     "account": "Account"
   },
   "overview": {
@@ -45,6 +47,8 @@
     "members": "Who can sign in to this VPN, and with which role. Viewers see everything; editors also add people and devices and end sessions; admins also remove people and manage groups, IP groups, members and tokens.",
     "signin": "Identity providers people can sign in with, such as OpenAsy Identity, Keycloak or Microsoft Entra ID, and which of their groups give which role.",
     "tokens": "For scripts and the command line tool. Each token has one role and an expiry; the secret is shown once.",
+    "audit-log": "Who did what, and what was refused.",
+    "backups": "Copies of this product's database, and how to restore one.",
     "adminsOnly": "Admins only",
     "askAdmin": "Ask an admin of this VPN for access.",
     "signOut": "Sign out"
